@@ -27,25 +27,25 @@ August is designed to provide a simple, clean and responsive chat experience whi
 
 ## 🎬 Demo
 
-[▶️ Watch August Demo](https://github.com/user-attachments/assets/ab969ae0-4987-4f2b-80f2-cd69a2292b2a)
+https://github.com/user-attachments/assets/150f628c-7083-4c72-b6c4-9f56e8e5dee1
 
 ## 📸 Screenshots
 
 ### Home screen and conversation
 
-<img width="100%" alt="August home screen" src="https://github.com/user-attachments/assets/de256cfd-cdf3-4ad9-b3e3-543f5f8e1bd1" />
+<img width="1362" height="674" alt="Image_1" src="https://github.com/user-attachments/assets/a25acd02-209e-4dc5-90ec-4d142d0ee9bf" />
 
 August's clean, dark-themed chat interface.
 
 ### Chat with August
 
-<img width="100%" alt="August chat interface" src="https://github.com/user-attachments/assets/6b533815-a0af-45ce-8565-a3a74f660b82" />
+<img width="1359" height="671" alt="Image_2" src="https://github.com/user-attachments/assets/6a698e72-d299-4e47-bf02-7181958fa5f9" />
 
 Ask questions and receive AI-generated responses.
 
 ### Model selection
 
-<img width="100%" alt="August model selection" src="https://github.com/user-attachments/assets/948e60c9-e0ac-4a5b-9802-837f0709cc31" />
+<img width="1364" height="677" alt="Image_4" src="https://github.com/user-attachments/assets/17039668-cde3-47d8-a468-334a7781adda" />
 
 Choose between two locally installed models directly from the sidebar:
 
@@ -54,7 +54,7 @@ Choose between two locally installed models directly from the sidebar:
 
 ### Sidebar and chat management
 
-<img width="100%" alt="August sidebar and chat management" src="https://github.com/user-attachments/assets/e6e93b2b-be10-42a7-8a17-426f5da5f0ce" />
+<img width="1361" height="672" alt="Image_3" src="https://github.com/user-attachments/assets/c1e3fd06-5dba-4cdd-bfb9-b0a98596bf0f" />
 
 Start new conversations, manage saved chats and unload the active model.
 
@@ -246,8 +246,6 @@ Some ideas for future versions of August:
 ---
 
 <div align="center">
-
-### Made with ❤️ by Hassan
 
 [GitHub Repository](https://github.com/Hassan1226/august-ai-assistant)
 
